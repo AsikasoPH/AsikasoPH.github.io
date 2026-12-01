@@ -10,7 +10,7 @@ A web guide for first-time jobseekers in the Philippines, built with HTML, CSS, 
 
 ## 1. About the Project
 
-**Asikaso PH** is an open-access web guide for fresh graduates and first-time jobseekers (based on the PSAHelpline.ph guide). No account is required to browse the informational pages—authentication is only used for **My Checklist**, where users can save their document preparation progress.
+**Asikaso PH** is an open-access web guide for fresh graduates and first-time jobseekers (based on the PSAHelpline.ph guide). No account is required to browse the informational pages, authentication is only used for **My Checklist**, where users can save their document preparation progress.
 
 ### Features
 - **Requirements:** Step-by-step guide for 8 core pre-employment requirements (PSA Birth Certificate, TIN, SSS, PhilHealth, Pag-IBIG, NBI Clearance, TOR, Occupational Permit) plus 3 optional requirements.
