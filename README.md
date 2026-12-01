@@ -1,6 +1,3 @@
-Ito na ang clean English version ng `README.md` mo—tinanggal ko na rin yung note tungkol sa Taglish comments at in-update ko na yung demo account sa `jofrancis@asikaso.ph` para tugma na sa `auth.js` ng `asikaso-clean` repository mo:
-
-```markdown
 # ASIKASO PH
 
 A web guide for first-time jobseekers in the Philippines, built with HTML, CSS, and JavaScript.
